@@ -1,0 +1,271 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "features": "Funktionen",
+    "guardian": "Guardian",
+    "editions": "Editionen",
+    "help": "Handbücher",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen"
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "menu": "Menü",
+    "close": "Menü schließen",
+    "language": "Sprache der Website",
+    "mainNav": "Hauptnavigation",
+    "footerNav": "Navigation im Fußbereich",
+    "guideNav": "Navigation in den Handbüchern",
+    "homeLink": "FLEETIQ-Startseite",
+    "status": "Veröffentlichung in Vorbereitung",
+    "android": "Android-App",
+    "viewFeatures": "Funktionen ansehen",
+    "viewGuardian": "Guardian entdecken",
+    "compare": "Editionen vergleichen",
+    "readGuide": "Handbuch öffnen",
+    "email": "E-Mail schreiben",
+    "back": "Zur Startseite",
+    "contents": "Inhalt",
+    "feature": "Funktion",
+    "termsFree": "Bedingungen für Personal Free",
+    "termsPro": "Bedingungen für Personal Pro",
+    "termsBusiness": "Bedingungen für Business",
+    "legal": "Rechtliche Informationen",
+    "screens": "App-Ansichten"
+  },
+  "seo": {
+    "home": [
+      "FLEETIQ | Fahrzeugakte und Guardian für Android",
+      "Wartung, Fahrzeugdokumente und Kosten im Blick. Erfahren Sie, welche OBD-Daten Guardian auslesen kann. Die Veröffentlichung bei Google Play ist in Vorbereitung."
+    ],
+    "features": [
+      "Funktionen zur Fahrzeugverwaltung | FLEETIQ",
+      "Die FLEETIQ-App für Android verwaltet Kilometerstände, Werkstattbesuche, Tankvorgänge, Dokumente und Termine für jedes Fahrzeug."
+    ],
+    "guardian": [
+      "Guardian | OBD-Sensoren, Fehlercodes und Berichte | FLEETIQ",
+      "Lesen Sie, welche Daten Guardian mit einem kompatiblen OBD-Adapter erfasst und wie Sie Livewerte, Fehlercodes und Leistungsschätzungen einordnen."
+    ],
+    "editions": [
+      "Personal Free, Personal Pro und Business | FLEETIQ",
+      "Vergleichen Sie die kostenlose Fahrzeugverwaltung mit Guardian und der vollständigen Sicherung in Personal Pro sowie dem Lizenzmodell für Organisationen."
+    ],
+    "help": [
+      "Handbücher zur App | FLEETIQ",
+      "Anleitungen zu Personal Free, Personal Pro, Business und Guardian, vom Anlegen eines Fahrzeugs bis zum Öffnen eines gespeicherten Berichts."
+    ],
+    "contact": [
+      "Kontakt und Hilfe | FLEETIQ",
+      "Kontaktieren Sie FLEETIQ bei Fragen zur Android-App, zum Datenschutz oder zum vertraglichen Vertrieb der Business-Edition."
+    ],
+    "privacy": [
+      "Datenschutzerklärung | FLEETIQ",
+      "Informationen zu Daten in FLEETIQ Personal, Android-Berechtigungen, Exporten, Abonnements und Ihren Datenschutzrechten."
+    ],
+    "terms": [
+      "Nutzungsbedingungen | FLEETIQ",
+      "Hier finden Sie die Bedingungen für Personal Free und Personal Pro sowie für den gesonderten vertraglichen Vertrieb von FLEETIQ Business."
+    ],
+    "notFound": [
+      "Seite nicht gefunden | FLEETIQ",
+      "Zur FLEETIQ-Startseite und zu den Handbüchern."
+    ]
+  },
+  "home": {
+    "headline": "Die Geschichte Ihres Autos an einem Ort.",
+    "intro": "FLEETIQ bündelt Wartungen, Dokumente und Kosten pro Fahrzeug auf Android. Mit Guardian sehen Sie auch, welche Daten Ihr Auto über den OBD-Anschluss liefert.",
+    "featuresTitle": "Vom ersten Tanken bis zur nächsten Wartung",
+    "guardianTitle": "Was kann Guardian bei Ihrem Auto auslesen?",
+    "guardianBody": "Schließen Sie einen kompatiblen Adapter an, um verfügbare Sensoren zu finden, Livewerte zu verfolgen und Berichte in der Fahrzeughistorie zu speichern.",
+    "editionsTitle": "Welche Edition passt zu Ihnen?",
+    "helpTitle": "Erste Schritte mit FLEETIQ",
+    "helpBody": "Die Handbücher zeigen, wie Sie ein Fahrzeug anlegen, eine Reparatur erfassen oder Ihren ersten Guardian-Bericht lesen."
+  },
+  "features": {
+    "headline": "Eine Akte für jedes Fahrzeug",
+    "intro": "Wählen Sie ein Fahrzeug, um seine erledigten Arbeiten, Dokumente und Kosten einzusehen.",
+    "items": [
+      [
+        "Fahrzeuge",
+        "Legen Sie für jedes Auto eine eigene Akte an. Personal Free verwaltet beliebig viele Fahrzeuge ohne Abonnement."
+      ],
+      [
+        "Kilometerstand",
+        "Tragen Sie den abgelesenen Kilometerstand mit Datum ein. Die bisherigen Werte helfen bei der Prüfung eines Eintrags und bei der Wartungsplanung."
+      ],
+      [
+        "Wartung und Reparaturen",
+        "Erfassen Sie die erledigte Arbeit mit Datum, Kilometerstand, Teilen und Arbeitskosten. Vereinbarte Termine bleiben von erledigten Arbeiten getrennt."
+      ],
+      [
+        "Dokumente und Anhänge",
+        "Hinterlegen Sie Versicherungspolicen, Fotos und Dokumente in der Fahrzeugakte. Vergleichen Sie beim Einlesen einer Police die per Texterkennung ausgefüllten Felder mit dem Original."
+      ],
+      [
+        "Tankvorgänge und Ausgaben",
+        "Tragen Sie Menge, Betrag und Währung ein. Vergleichen Sie Kraftstoff-, Wartungs- und sonstige Kosten desselben Fahrzeugs."
+      ],
+      [
+        "Termine und Erinnerungen",
+        "Planen Sie Werkstattbesuche und behalten Sie Fälligkeiten im Blick. Erlauben Sie in Android Benachrichtigungen für Erinnerungen."
+      ],
+      [
+        "Historie und Export",
+        "Öffnen Sie ein Ereignis in der Historie oder exportieren Sie einen im jeweiligen Modul angebotenen Bericht. Den Speicherort wählen Sie selbst."
+      ],
+      [
+        "Offline-Zugriff",
+        "Gespeicherte Einträge und Handbücher der Personal-Editionen stehen auf dem Telefon zur Verfügung. Zur regelmäßigen Prüfung des Pro-Abos ist eine Verbindung zu Google Play erforderlich."
+      ]
+    ]
+  },
+  "guardian": {
+    "headline": "Was Ihr Auto über OBD meldet",
+    "intro": "Guardian liest die Daten aus, die das Steuergerät und der Adapter liefern können. Richten Sie die Verbindung bei geparktem Fahrzeug ein.",
+    "items": [
+      [
+        "Adapter verbinden",
+        "Stecken Sie einen kompatiblen ELM327-Adapter mit klassischem Bluetooth in die OBD-II-Buchse. Koppeln Sie ihn in Android, wählen Sie das Fahrzeug und erlauben Sie den Zugriff auf Geräte in der Nähe."
+      ],
+      [
+        "Sensoren und Kompatibilität",
+        "Die Analyse identifiziert das Steuergerät (ECU) und verfügbare Parameter. Für einen als unterstützt gemeldeten Parameter kann der erste gültige Messwert noch ausstehen. Das Handbuch erklärt die schnelle, vollständige und gezielte Prüfung."
+      ],
+      [
+        "Guardian Live",
+        "Wählen Sie verfügbare Sensoren, verfolgen Sie Werte und Diagramme und starten oder beenden Sie die Aufzeichnung. Beim Einklappen der Parameterliste bleibt Ihre Auswahl erhalten."
+      ],
+      [
+        "Guardian Check",
+        "Lesen Sie gespeicherte, anstehende und permanente Fehlercodes getrennt. „NO DATA“ bedeutet, dass keine verwertbare Antwort vorlag. Eine Prüfung kann daher ein Teilergebnis liefern."
+      ],
+      [
+        "Guardian Performance",
+        "Geben Sie die Gesamtmasse ein und prüfen Sie die Geschwindigkeitsquelle und die Streckenbedingungen. Der Bericht unterscheidet den Beschleunigungsanteil, die geschätzte Gesamtleistung am Rad und bei ausreichenden Daten die Motorleistung."
+      ],
+      [
+        "Historie und Berichte",
+        "Öffnen Sie eine Sitzung erneut, um Diagramm, Messzeitpunkt und Qualität der Werte zu prüfen. Exportieren Sie einen verfügbaren CSV- oder PDF-Bericht und achten Sie auf den Empfänger."
+      ]
+    ],
+    "interpretTitle": "Ergebnisse einordnen",
+    "interpret": [
+      [
+        "Messwert",
+        "Jeder Messwert hat eine Quelle, eine Einheit und einen Zeitpunkt. Welche Vorgänge sichtbar werden, hängt von den Fähigkeiten des Steuergeräts und der Antwortzeit des Adapters ab."
+      ],
+      [
+        "Schätzung",
+        "Eine beobachtete Leistungsspitze kann sehr kurz sein. Beachten Sie das Unsicherheitsintervall und unterscheiden Sie eine bestätigte Spitze von der über längere Zeit gehaltenen Leistung. Ein Leistungsprüfstand misst unter kontrollierten Bedingungen."
+      ],
+      [
+        "Diagnose",
+        "Ein Fehlercode oder ein einzelner Messwert liefert einen Hinweis. Um eine Ursache zu bestätigen, gleicht eine Fachkraft die Daten mit den Symptomen und Prüfungen am Fahrzeug ab."
+      ]
+    ]
+  },
+  "editions": {
+    "headline": "Die passende FLEETIQ-Edition",
+    "intro": "Die Personal-Editionen sind für Ihre eigenen Fahrzeuge gedacht. Organisationen erhalten Business im gesonderten Vertrieb. Alle Editionen sind werbefrei.",
+    "cards": [
+      [
+        "FLEETIQ Personal Free",
+        "Fahrzeugakten, Dokumente, Kosten und Historie ohne Pflichtabonnement."
+      ],
+      [
+        "FLEETIQ Personal Pro",
+        "Enthält die Funktionen von Personal Free, Guardian sowie die vollständige Sicherung und Wiederherstellung. Das Abo wird über Google Play verwaltet."
+      ],
+      [
+        "FLEETIQ Business",
+        "Die Organisation verwaltet Benutzer, Rollen, Geräte und den Abgleich mit ihrem eingerichteten Server im Rahmen eines eigenen Vertrags."
+      ]
+    ],
+    "tableTitle": "Funktionen nach Edition",
+    "rows": [
+      [
+        "Fahrzeugakte, Wartung und Dokumente",
+        "Enthalten",
+        "Enthalten",
+        "Je nach Rolle"
+      ],
+      [
+        "Guardian",
+        "Nicht verfügbar",
+        "Enthalten",
+        "Je nach Lizenz und Rolle"
+      ],
+      [
+        "Vollständige Sicherung und Wiederherstellung",
+        "Nicht verfügbar",
+        "Enthalten",
+        "Nach Berechtigung der Organisation"
+      ],
+      [
+        "Business-Benutzer, Rollen und Synchronisierung",
+        "Nicht verfügbar",
+        "Nicht verfügbar",
+        "Vertraglich geregelt"
+      ],
+      [
+        "Zugang",
+        "Kostenlos",
+        "Abo über Google Play",
+        "Separater Vertrag"
+      ]
+    ],
+    "billing": "Zum Start können Sie Preis, Abrechnungszeitraum und Verfügbarkeit des Personal-Pro-Angebots vor dem Kauf bei Google Play prüfen."
+  },
+  "help": {
+    "headline": "Handbücher zur App",
+    "intro": "Wählen Sie das Handbuch für Ihre Edition oder öffnen Sie direkt die Guardian-Anleitung. Die wichtigsten Anweisungen sind auch in der App verfügbar.",
+    "manuals": {
+      "free": [
+        "Handbuch Personal Free",
+        "Legen Sie Ihr erstes Fahrzeug an, erfassen Sie Kilometerstände und verwalten Sie Dokumente und Kosten."
+      ],
+      "pro": [
+        "Handbuch Personal Pro",
+        "Prüfen Sie Ihr Abo und erfahren Sie, wie Sie eine vollständige Sicherung erstellen und wiederherstellen."
+      ],
+      "business": [
+        "Handbuch Business",
+        "Anleitungen zu Lizenz, Benutzerrechten, Geräten und Synchronisierung."
+      ],
+      "guardian": [
+        "Guardian-Anleitung",
+        "Verbinden Sie den Adapter, ermitteln Sie verfügbare Sensoren und lesen Sie Ergebnisse aus Live, Check und Performance."
+      ]
+    },
+    "legalBody": "Hier finden Sie die Datenschutzerklärung und die Nutzungsbedingungen Ihrer Edition."
+  },
+  "contact": {
+    "headline": "Kontakt zu FLEETIQ",
+    "intro": "Für Fragen zur App, zu Ihren Datenschutzrechten oder zum Business-Vertrieb schreiben Sie an die unten angegebene offizielle E-Mail-Adresse.",
+    "supportTitle": "Hilfe zur App",
+    "support": "Geben Sie Edition, Android-Version, betroffene Ansicht und die Schritte vor dem Problem an. Decken Sie auf Bildschirmfotos Kennzeichen, Fahrzeugidentifikationsnummern und persönliche Daten ab.",
+    "businessTitle": "Business-Anfragen",
+    "business": "Beschreiben Sie für eine Lizenzanfrage die Art Ihrer Organisation und den Ablauf, den Sie besprechen möchten."
+  },
+  "legal": {
+    "privacyTitle": "Datenschutzerklärung",
+    "termsTitle": "Nutzungsbedingungen",
+    "privacyIntro": "Erfahren Sie, wie Personal Free und Personal Pro Daten verwenden und wie Sie die verantwortliche Person erreichen.",
+    "termsIntro": "Wählen Sie die Bedingungen für Ihre Edition. Für den Business-Vertrieb gilt ein gesonderter Vertrag.",
+    "preview": "Die rechtlichen Dokumente zur App werden vor der Veröffentlichung geprüft.",
+    "websiteLink": "Datenschutzhinweise zur Website"
+  },
+  "notFound": {
+    "headline": "Seite nicht gefunden",
+    "intro": "Kehren Sie zur Startseite zurück oder wählen Sie im Hilfebereich ein Handbuch."
+  },
+  "screens": {
+    "overview": "Fahrzeugübersicht",
+    "vehicle": "Fahrzeugakte",
+    "service": "Wartung und Historie",
+    "live": "Messwerte und Diagramme in Guardian Live",
+    "check": "Guardian-Check-Bericht",
+    "performance": "Guardian-Performance-Bericht"
+  }
+}

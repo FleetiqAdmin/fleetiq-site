@@ -1,0 +1,271 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "features": "Funcționalități",
+    "guardian": "Guardian",
+    "editions": "Ediții",
+    "help": "Ghiduri",
+    "contact": "Contact",
+    "privacy": "Confidențialitate",
+    "terms": "Termeni"
+  },
+  "ui": {
+    "skip": "Sari la conținut",
+    "menu": "Meniu",
+    "close": "Închide meniul",
+    "language": "Limba site-ului",
+    "mainNav": "Navigare principală",
+    "footerNav": "Navigare în subsol",
+    "guideNav": "Navigare între ghiduri",
+    "homeLink": "FLEETIQ · prima pagină",
+    "status": "În pregătire pentru lansare",
+    "android": "Aplicație Android",
+    "viewFeatures": "Explorează funcționalitățile",
+    "viewGuardian": "Descoperă Guardian",
+    "compare": "Compară edițiile",
+    "readGuide": "Deschide ghidul",
+    "email": "Scrie-ne",
+    "back": "Înapoi la prima pagină",
+    "contents": "Cuprins",
+    "feature": "Funcție",
+    "termsFree": "Termeni Personal Free",
+    "termsPro": "Termeni Personal Pro",
+    "termsBusiness": "Condiții Business",
+    "legal": "Documente juridice",
+    "screens": "Imagini din aplicație"
+  },
+  "seo": {
+    "home": [
+      "FLEETIQ | Evidența vehiculelor și Guardian pentru Android",
+      "Ține evidența reviziilor, documentelor și cheltuielilor. Descoperă cum folosește Guardian datele OBD ale vehiculului tău. În pregătire pentru Google Play."
+    ],
+    "features": [
+      "Funcționalități | FLEETIQ",
+      "Vezi cum păstrezi kilometrajul, lucrările, alimentările, documentele și programările fiecărui vehicul în aplicația Android FLEETIQ."
+    ],
+    "guardian": [
+      "Guardian | Senzori OBD, diagnoză și rapoarte | FLEETIQ",
+      "Află ce poate citi Guardian printr-un adaptor OBD compatibil și cum interpretezi datele live, codurile de eroare și estimările de putere."
+    ],
+    "editions": [
+      "Edițiile Personal Free, Personal Pro și Business | FLEETIQ",
+      "Compară evidența personală gratuită cu Guardian și backupul din Personal Pro. Descoperă modul de licențiere pentru organizații."
+    ],
+    "help": [
+      "Ghiduri de utilizare | FLEETIQ",
+      "Consultă manualele Personal Free, Personal Pro, Business și Guardian, de la adăugarea primului vehicul la deschiderea unui raport."
+    ],
+    "contact": [
+      "Contact și asistență | FLEETIQ",
+      "Contactează FLEETIQ pentru întrebări despre aplicația Android, confidențialitate sau distribuția contractuală Business."
+    ],
+    "privacy": [
+      "Politica de confidențialitate | FLEETIQ",
+      "Informații despre datele aplicației FLEETIQ Personal, permisiunile Android, exporturi, abonament și drepturile utilizatorului."
+    ],
+    "terms": [
+      "Termeni și condiții | FLEETIQ",
+      "Consultă condițiile aplicabile pentru Personal Free, Personal Pro și distribuția contractuală FLEETIQ Business."
+    ],
+    "notFound": [
+      "Pagina nu a fost găsită | FLEETIQ",
+      "Găsește pagina principală și ghidurile de utilizare FLEETIQ."
+    ]
+  },
+  "home": {
+    "headline": "Tot istoricul mașinii, într-un singur loc.",
+    "intro": "FLEETIQ adună reviziile, documentele și costurile fiecărui vehicul pe Android. Cu Guardian poți vedea și ce raportează mașina prin portul OBD.",
+    "featuresTitle": "De la prima alimentare la următoarea revizie",
+    "guardianTitle": "Ce poate citi Guardian din mașina ta?",
+    "guardianBody": "Conectează un adaptor compatibil pentru a vedea senzorii disponibili, a urmări datele live și a păstra rapoartele alături de istoricul vehiculului.",
+    "editionsTitle": "Alege ediția care ți se potrivește",
+    "helpTitle": "Cum începi cu FLEETIQ",
+    "helpBody": "Ghidurile explică pas cu pas cum adaugi un vehicul, salvezi o lucrare sau interpretezi primul raport Guardian."
+  },
+  "features": {
+    "headline": "Dosarul fiecărui vehicul",
+    "intro": "Selectează mașina pentru a găsi lucrările efectuate, documentele și cheltuielile ei.",
+    "items": [
+      [
+        "Vehicule",
+        "Creează câte o fișă pentru fiecare mașină. În Personal Free poți gestiona oricâte vehicule, fără abonament."
+      ],
+      [
+        "Kilometraj",
+        "Înregistrează valoarea și data citirii. Consultă istoricul când verifici o valoare sau pregătești următoarea revizie."
+      ],
+      [
+        "Revizii și intervenții",
+        "Notează lucrarea efectuată, data, kilometrajul, piesele și manopera. Programările viitoare rămân distincte de lucrările finalizate."
+      ],
+      [
+        "Documente și atașamente",
+        "Păstrează polițe, fotografii și documente în fișa vehiculului. La importul unei polițe, verifică în original câmpurile completate prin recunoașterea textului."
+      ],
+      [
+        "Alimentări și cheltuieli",
+        "Înregistrează cantitatea, suma și moneda. Compară alimentările, întreținerea și celelalte cheltuieli ale aceluiași vehicul."
+      ],
+      [
+        "Programări și mementouri",
+        "Planifică vizita la service și urmărește termenele. Pentru mementouri, permite notificările în Android."
+      ],
+      [
+        "Istoric și exporturi",
+        "Redeschide evenimentul din istoric sau exportă raportul disponibil în modulul folosit. Alege unde salvezi fișierul."
+      ],
+      [
+        "Acces offline",
+        "În edițiile Personal ai acces pe telefon la înregistrările și ghidurile salvate. Verificarea abonamentului Pro necesită periodic conexiune la Google Play."
+      ]
+    ]
+  },
+  "guardian": {
+    "headline": "Ce îți spune mașina prin OBD",
+    "intro": "Guardian citește datele pe care calculatorul vehiculului și adaptorul le pot furniza. Configurează conexiunea când mașina este staționată.",
+    "items": [
+      [
+        "Conectarea adaptorului",
+        "Conectează un adaptor Bluetooth clasic compatibil ELM327 la portul OBD-II. Împerechează-l în Android, selectează vehiculul și acordă permisiunea pentru dispozitivele din apropiere."
+      ],
+      [
+        "Senzori și compatibilitate",
+        "Analiza identifică unitatea de control (ECU) și parametrii disponibili. Un parametru declarat suportat poate să nu aibă încă o citire validă. Ghidul explică verificarea rapidă, completă și selectivă."
+      ],
+      [
+        "Guardian Live",
+        "Alege senzorii eligibili, urmărește valorile și graficele și pornește sau oprește înregistrarea. Lista de parametri se poate restrânge păstrând selecția."
+      ],
+      [
+        "Guardian Check",
+        "Consultă separat codurile de eroare memorate, în așteptare și permanente. „NO DATA” înseamnă că nu a sosit un răspuns utilizabil. Rezultatul poate rămâne parțial."
+      ],
+      [
+        "Guardian Performance",
+        "Indică masa totală și verifică sursa vitezei și condițiile traseului. Raportul separă componenta de accelerație, totalul estimat la roți și puterea la motor, când există dovezi suficiente."
+      ],
+      [
+        "Istoric și rapoarte",
+        "Redeschide sesiunea pentru a compara graficul, momentul și calitatea citirii. Exportă raportul disponibil în CSV sau PDF și verifică destinatarul fișierului."
+      ]
+    ],
+    "interpretTitle": "Cum interpretezi un rezultat",
+    "interpret": [
+      [
+        "Măsurătoare",
+        "O valoare citită are o sursă, o unitate și un moment. Capabilitățile ECU și timpul de răspuns al adaptorului limitează ce poți observa."
+      ],
+      [
+        "Estimare",
+        "Un vârf observat poate fi foarte scurt. Consultă intervalul de incertitudine și distincția dintre un vârf validat și puterea susținută. Un dinamometru măsoară în condiții controlate."
+      ],
+      [
+        "Diagnostic",
+        "Un cod DTC sau o valoare izolată oferă un indiciu. Pentru a confirma cauza unei defecțiuni, un specialist confruntă datele cu simptomele și verificările pe vehicul."
+      ]
+    ]
+  },
+  "editions": {
+    "headline": "Alege ediția FLEETIQ",
+    "intro": "Edițiile Personal sunt pentru evidența proprie. Business se distribuie separat organizațiilor. Toate edițiile sunt fără reclame.",
+    "cards": [
+      [
+        "FLEETIQ Personal Free",
+        "Dosarele vehiculelor, costurile, documentele și istoricul lor, fără abonament obligatoriu."
+      ],
+      [
+        "FLEETIQ Personal Pro",
+        "Include funcțiile Personal Free, Guardian și backupul complet cu restaurare. Abonamentul se gestionează prin Google Play."
+      ],
+      [
+        "FLEETIQ Business",
+        "Organizația gestionează utilizatori, roluri, dispozitive și sincronizarea cu serverul configurat, conform contractului."
+      ]
+    ],
+    "tableTitle": "Funcții pe ediții",
+    "rows": [
+      [
+        "Evidență vehicule, service și documente",
+        "Inclusă",
+        "Inclusă",
+        "Conform rolului"
+      ],
+      [
+        "Guardian",
+        "Indisponibil",
+        "Inclus",
+        "Conform licenței și rolului"
+      ],
+      [
+        "Backup complet și restaurare",
+        "Indisponibil",
+        "Inclus",
+        "Conform drepturilor organizației"
+      ],
+      [
+        "Utilizatori, roluri și sincronizare Business",
+        "Indisponibil",
+        "Indisponibil",
+        "Conform contractului"
+      ],
+      [
+        "Acces comercial",
+        "Gratuit",
+        "Abonament Google Play",
+        "Contract separat"
+      ]
+    ],
+    "billing": "La lansare, prețul, perioada și disponibilitatea ofertei Personal Pro se vor verifica în Google Play, înainte de confirmarea achiziției."
+  },
+  "help": {
+    "headline": "Ghiduri de utilizare",
+    "intro": "Alege manualul ediției tale sau mergi direct la ghidul Guardian. Instrucțiunile esențiale sunt disponibile și în aplicație.",
+    "manuals": {
+      "free": [
+        "Manual Personal Free",
+        "Adaugă primul vehicul, notează kilometrajul, organizează documente și urmărește costurile."
+      ],
+      "pro": [
+        "Manual Personal Pro",
+        "Verifică abonamentul și află cum salvezi și restaurezi o copie completă."
+      ],
+      "business": [
+        "Manual Business",
+        "Consultă pașii pentru licență, drepturile utilizatorilor, dispozitive și sincronizare."
+      ],
+      "guardian": [
+        "Ghid Guardian",
+        "Conectează adaptorul, detectează senzorii și interpretează sesiuni Live, Check și Performance."
+      ]
+    },
+    "legalBody": "Consultă politica de confidențialitate și condițiile aplicabile ediției tale."
+  },
+  "contact": {
+    "headline": "Contact FLEETIQ",
+    "intro": "Pentru întrebări despre aplicație, drepturile privind datele sau distribuția Business, scrie la adresa oficială de mai jos.",
+    "supportTitle": "Ajutor pentru aplicație",
+    "support": "Indică ediția, versiunea Android, ecranul și pașii după care apare problema. Dacă trimiți o captură, acoperă numărul de înmatriculare, VIN-ul și datele personale.",
+    "businessTitle": "Distribuție Business",
+    "business": "Pentru licențiere contractuală, descrie tipul organizației și fluxul pe care dorești să îl discuți."
+  },
+  "legal": {
+    "privacyTitle": "Politica de confidențialitate",
+    "termsTitle": "Termeni și condiții",
+    "privacyIntro": "Consultă informațiile privind datele folosite în Personal Free și Personal Pro și cum poți contacta operatorul.",
+    "termsIntro": "Alege condițiile ediției pe care o folosești. Distribuția Business are condiții contractuale separate.",
+    "preview": "Documentele juridice ale aplicației sunt în curs de aprobare înaintea lansării.",
+    "websiteLink": "Informații despre confidențialitatea site-ului"
+  },
+  "notFound": {
+    "headline": "Pagina nu a fost găsită",
+    "intro": "Poți reveni la prima pagină sau poți alege un ghid din secțiunea de ajutor."
+  },
+  "screens": {
+    "overview": "Privire de ansamblu asupra vehiculelor",
+    "vehicle": "Fișa unui vehicul",
+    "service": "Întreținere și istoric",
+    "live": "Valori și grafice Guardian Live",
+    "check": "Raport Guardian Check",
+    "performance": "Raport Guardian Performance"
+  }
+}

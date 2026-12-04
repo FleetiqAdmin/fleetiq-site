@@ -1,0 +1,271 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "guardian": "Guardian",
+    "editions": "Editions",
+    "help": "Guides",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close menu",
+    "language": "Site language",
+    "mainNav": "Main navigation",
+    "footerNav": "Footer navigation",
+    "guideNav": "Guide navigation",
+    "homeLink": "FLEETIQ home",
+    "status": "Preparing for launch",
+    "android": "Android app",
+    "viewFeatures": "Explore the features",
+    "viewGuardian": "Explore Guardian",
+    "compare": "Compare editions",
+    "readGuide": "Open the guide",
+    "email": "Email us",
+    "back": "Back to home",
+    "contents": "Contents",
+    "feature": "Feature",
+    "termsFree": "Personal Free terms",
+    "termsPro": "Personal Pro terms",
+    "termsBusiness": "Business terms",
+    "legal": "Legal documents",
+    "screens": "App screenshots"
+  },
+  "seo": {
+    "home": [
+      "FLEETIQ | Vehicle records and Guardian for Android",
+      "Keep track of maintenance, documents and running costs. See how Guardian reads the OBD data your vehicle can provide. Coming to Google Play."
+    ],
+    "features": [
+      "Vehicle management features | FLEETIQ",
+      "Explore mileage logs, service records, fuel, documents and appointment reminders in the FLEETIQ Android app."
+    ],
+    "guardian": [
+      "Guardian | OBD sensors, checks and reports | FLEETIQ",
+      "Discover what Guardian can read with a compatible OBD adapter and how to interpret live values, trouble codes and power estimates."
+    ],
+    "editions": [
+      "Personal Free, Personal Pro and Business editions | FLEETIQ",
+      "Compare free vehicle management with Guardian and full backups in Personal Pro. Learn how organisations license FLEETIQ Business."
+    ],
+    "help": [
+      "User guides | FLEETIQ",
+      "Read the Personal Free, Personal Pro, Business and Guardian guides, from adding a vehicle to opening a saved report."
+    ],
+    "contact": [
+      "Contact and support | FLEETIQ",
+      "Contact FLEETIQ about the Android app, privacy or contractual distribution of the Business edition."
+    ],
+    "privacy": [
+      "Privacy policy | FLEETIQ",
+      "Read about FLEETIQ Personal app data, Android permissions, exports, subscriptions and your data protection rights."
+    ],
+    "terms": [
+      "Terms and conditions | FLEETIQ",
+      "Find the terms for Personal Free, Personal Pro and the separate contractual distribution of FLEETIQ Business."
+    ],
+    "notFound": [
+      "Page not found | FLEETIQ",
+      "Find the FLEETIQ home page and user guides."
+    ]
+  },
+  "home": {
+    "headline": "Your car’s history, all in one place.",
+    "intro": "FLEETIQ brings service records, documents and running costs together on Android. With Guardian, you can also see what your car reports through its OBD port.",
+    "featuresTitle": "From the first fill-up to the next service",
+    "guardianTitle": "What can Guardian read from your car?",
+    "guardianBody": "Connect a compatible adapter to discover available sensors, follow live readings and keep reports with the vehicle’s history.",
+    "editionsTitle": "Find your FLEETIQ edition",
+    "helpTitle": "Getting started with FLEETIQ",
+    "helpBody": "Follow the guides to add a vehicle, record a repair or make sense of your first Guardian report."
+  },
+  "features": {
+    "headline": "A record for every vehicle",
+    "intro": "Select a vehicle to find its completed work, documents and running costs.",
+    "items": [
+      [
+        "Vehicles",
+        "Create a record for each car. Personal Free supports any number of vehicles without a subscription."
+      ],
+      [
+        "Mileage",
+        "Enter a reading and its date. Use the mileage history when checking an entry or planning the next service."
+      ],
+      [
+        "Maintenance and repairs",
+        "Record completed work, the date, mileage, parts and labour. Future appointments stay separate from the work already done."
+      ],
+      [
+        "Documents and attachments",
+        "Keep insurance policies, photos and documents with the vehicle. When importing a policy, compare the fields filled by text recognition with the original."
+      ],
+      [
+        "Fuel and expenses",
+        "Record the quantity, amount and currency. Compare fuel, maintenance and other expenses for the same vehicle."
+      ],
+      [
+        "Appointments and reminders",
+        "Schedule workshop visits and keep track of due dates. Allow Android notifications to receive reminders."
+      ],
+      [
+        "History and exports",
+        "Reopen an event from its history or export the report offered by the active module. Choose where to save the file."
+      ],
+      [
+        "Offline access",
+        "Your saved Personal records and guides are available on the phone. Personal Pro needs to reconnect to Google Play periodically to verify the subscription."
+      ]
+    ]
+  },
+  "guardian": {
+    "headline": "What your car reports through OBD",
+    "intro": "Guardian reads the data your vehicle’s control unit and adapter can supply. Set up the connection while parked.",
+    "items": [
+      [
+        "Connect the adapter",
+        "Plug a compatible ELM327 classic Bluetooth adapter into the OBD-II port. Pair it in Android, select the vehicle and allow access to nearby devices."
+      ],
+      [
+        "Sensors and compatibility",
+        "The scan identifies the electronic control unit (ECU) and its available parameters. A parameter declared as supported may have no valid reading yet. The guide covers quick, full and selective checks."
+      ],
+      [
+        "Guardian Live",
+        "Choose eligible sensors, follow readings and charts, and start or stop recording. Collapse the parameter list while keeping your selection."
+      ],
+      [
+        "Guardian Check",
+        "Review stored, pending and permanent trouble codes separately. “NO DATA” means a usable reply did not arrive. A check can have a partial result."
+      ],
+      [
+        "Guardian Performance",
+        "Enter the total mass and check the speed source and route conditions. The report separates the acceleration component, estimated total wheel power and engine power where enough evidence exists."
+      ],
+      [
+        "History and reports",
+        "Reopen a session to check the chart, measurement time and reading quality. Export the available CSV or PDF report and check where you send the file."
+      ]
+    ],
+    "interpretTitle": "How to read a result",
+    "interpret": [
+      [
+        "Measurement",
+        "A reading has a source, a unit and a time. The ECU’s capabilities and the adapter’s response time limit what you can observe."
+      ],
+      [
+        "Estimate",
+        "An observed peak may be brief. Read the uncertainty interval and distinguish a validated peak from sustained power. A dynamometer measures under controlled conditions."
+      ],
+      [
+        "Diagnosis",
+        "A trouble code or isolated reading gives you a clue. To confirm the cause of a fault, a technician compares the data with symptoms and checks on the vehicle."
+      ]
+    ]
+  },
+  "editions": {
+    "headline": "Choose a FLEETIQ edition",
+    "intro": "Personal editions are for your own vehicle records. Business is distributed separately to organisations. Every edition is ad-free.",
+    "cards": [
+      [
+        "FLEETIQ Personal Free",
+        "Manage vehicle records, documents, costs and history without a required subscription."
+      ],
+      [
+        "FLEETIQ Personal Pro",
+        "Includes Personal Free features, Guardian and full backup and restore. Google Play manages the subscription."
+      ],
+      [
+        "FLEETIQ Business",
+        "Organisations manage users, roles, devices and synchronisation with their configured server under a separate contract."
+      ]
+    ],
+    "tableTitle": "Features by edition",
+    "rows": [
+      [
+        "Vehicle, service and document records",
+        "Included",
+        "Included",
+        "According to role"
+      ],
+      [
+        "Guardian",
+        "Unavailable",
+        "Included",
+        "According to licence and role"
+      ],
+      [
+        "Full backup and restore",
+        "Unavailable",
+        "Included",
+        "According to organisation permissions"
+      ],
+      [
+        "Business users, roles and synchronisation",
+        "Unavailable",
+        "Unavailable",
+        "According to contract"
+      ],
+      [
+        "Access",
+        "Free",
+        "Google Play subscription",
+        "Separate contract"
+      ]
+    ],
+    "billing": "At launch, check Google Play for the Personal Pro price, billing period and offer availability before confirming a purchase."
+  },
+  "help": {
+    "headline": "User guides",
+    "intro": "Choose your edition’s manual or go straight to Guardian. Essential instructions are also available in the app.",
+    "manuals": {
+      "free": [
+        "Personal Free manual",
+        "Add your first vehicle, enter mileage, organise documents and track costs."
+      ],
+      "pro": [
+        "Personal Pro manual",
+        "Check your subscription and learn to create and restore a full backup."
+      ],
+      "business": [
+        "Business manual",
+        "Find instructions for licensing, user access, devices and synchronisation."
+      ],
+      "guardian": [
+        "Guardian guide",
+        "Connect your adapter, discover sensors and interpret Live, Check and Performance sessions."
+      ]
+    },
+    "legalBody": "Read the privacy policy and the terms that apply to your edition."
+  },
+  "contact": {
+    "headline": "Contact FLEETIQ",
+    "intro": "For questions about the app, your data rights or Business distribution, email the official address below.",
+    "supportTitle": "App support",
+    "support": "Include your edition, Android version, the screen and the steps leading to the issue. If you send a screenshot, cover registration numbers, VINs and personal details.",
+    "businessTitle": "Business enquiries",
+    "business": "For contractual licensing, describe your type of organisation and the workflow you would like to discuss."
+  },
+  "legal": {
+    "privacyTitle": "Privacy policy",
+    "termsTitle": "Terms and conditions",
+    "privacyIntro": "Read how Personal Free and Personal Pro use data and how to contact the controller.",
+    "termsIntro": "Choose the terms for your edition. Business distribution is governed by a separate contract.",
+    "preview": "The app’s legal documents are under review ahead of launch.",
+    "websiteLink": "Website privacy information"
+  },
+  "notFound": {
+    "headline": "Page not found",
+    "intro": "Return to the home page or choose a guide from the help section."
+  },
+  "screens": {
+    "overview": "Vehicle overview",
+    "vehicle": "Vehicle record",
+    "service": "Maintenance and history",
+    "live": "Guardian Live readings and charts",
+    "check": "Guardian Check report",
+    "performance": "Guardian Performance report"
+  }
+}

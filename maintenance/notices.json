@@ -1,0 +1,188 @@
+{
+  "ro": {
+    "privacy": {
+      "title": "Confidențialitate",
+      "description": "FLEETIQ este în pregătire pentru Android. Această pagină descrie versiunea în pregătire. Documentul juridic aprobat va fi disponibil aici înainte de lansarea aplicației.",
+      "sections": [
+        [
+          "Vizitarea site-ului și contactul",
+          "GitHub Pages găzduiește site-ul și înregistrează adresele IP pentru securitate. Poți citi paginile fără cont. Dacă scrii la fleetiq.office@gmail.com, titularul primește mesajul și adresa de răspuns prin Gmail. Trimite doar datele necesare. Pentru o întrebare generală nu este nevoie de documente ale vehiculului, VIN sau acte personale."
+        ],
+        [
+          "Limba site-ului",
+          "Când alegi o limbă, browserul păstrează alegerea pe dispozitiv. Poți schimba limba din meniu sau poți șterge preferința din datele site-ului."
+        ]
+      ]
+    },
+    "terms-free": {
+      "title": "Condiții pentru Personal Free",
+      "description": "FLEETIQ este în pregătire pentru Android. Această pagină descrie versiunea în pregătire. Documentul juridic aprobat va fi disponibil aici înainte de lansarea aplicației.",
+      "sections": []
+    },
+    "terms-pro": {
+      "title": "Condiții pentru Personal Pro",
+      "description": "FLEETIQ este în pregătire pentru Android. Această pagină descrie versiunea în pregătire. Documentul juridic aprobat va fi disponibil aici înainte de lansarea aplicației.",
+      "sections": []
+    },
+    "terms-business": {
+      "title": "Condiții pentru Business",
+      "description": "FLEETIQ este în pregătire pentru Android. Această pagină descrie versiunea în pregătire. Documentul juridic aprobat va fi disponibil aici înainte de lansarea aplicației.",
+      "sections": []
+    }
+  },
+  "en": {
+    "privacy": {
+      "title": "Privacy",
+      "description": "FLEETIQ is preparing for its Android launch. This page describes the version in preparation. The approved legal document will be available here before the app launches.",
+      "sections": [
+        [
+          "Visiting the site and contacting support",
+          "GitHub Pages hosts the site and logs visitors’ IP addresses for security. You can read the pages without an account. If you email fleetiq.office@gmail.com, the operator receives your message and reply address via Gmail. Send only what is needed. General enquiries do not require vehicle paperwork, a VIN or identity documents."
+        ],
+        [
+          "Website language",
+          "When you select a language, your browser saves that choice on your device. Change it in the menu or clear the preference in your browser’s site data."
+        ]
+      ]
+    },
+    "terms-free": {
+      "title": "Personal Free terms",
+      "description": "FLEETIQ is preparing for its Android launch. This page describes the version in preparation. The approved legal document will be available here before the app launches.",
+      "sections": []
+    },
+    "terms-pro": {
+      "title": "Personal Pro terms",
+      "description": "FLEETIQ is preparing for its Android launch. This page describes the version in preparation. The approved legal document will be available here before the app launches.",
+      "sections": []
+    },
+    "terms-business": {
+      "title": "Business terms",
+      "description": "FLEETIQ is preparing for its Android launch. This page describes the version in preparation. The approved legal document will be available here before the app launches.",
+      "sections": []
+    }
+  },
+  "de": {
+    "privacy": {
+      "title": "Datenschutz",
+      "description": "FLEETIQ wird für den Start auf Android vorbereitet. Diese Seite beschreibt die vorgesehene Fassung. Das freigegebene Rechtsdokument wird vor dem Start der App hier veröffentlicht.",
+      "sections": [
+        [
+          "Websitebesuch und E-Mail-Kontakt",
+          "GitHub Pages hostet die Website und protokolliert die IP-Adressen der Besucher aus Sicherheitsgründen. Für den Zugriff ist kein Konto erforderlich. Bei einer Nachricht an fleetiq.office@gmail.com erhält der Anbieter Ihre Nachricht und Ihre Antwortadresse über Gmail. Senden Sie nur die nötigen Angaben. Für eine allgemeine Frage brauchen Sie weder Fahrzeugpapiere noch Fahrzeugidentifikationsnummer oder Ausweis beizufügen."
+        ],
+        [
+          "Sprache der Website",
+          "Wenn Sie eine Sprache wählen, speichert Ihr Browser diese Auswahl auf Ihrem Gerät. Sie können die Sprache im Menü ändern oder die Einstellung über die Websitedaten Ihres Browsers löschen."
+        ]
+      ]
+    },
+    "terms-free": {
+      "title": "Bedingungen für Personal Free",
+      "description": "FLEETIQ wird für den Start auf Android vorbereitet. Diese Seite beschreibt die vorgesehene Fassung. Das freigegebene Rechtsdokument wird vor dem Start der App hier veröffentlicht.",
+      "sections": []
+    },
+    "terms-pro": {
+      "title": "Bedingungen für Personal Pro",
+      "description": "FLEETIQ wird für den Start auf Android vorbereitet. Diese Seite beschreibt die vorgesehene Fassung. Das freigegebene Rechtsdokument wird vor dem Start der App hier veröffentlicht.",
+      "sections": []
+    },
+    "terms-business": {
+      "title": "Bedingungen für Business",
+      "description": "FLEETIQ wird für den Start auf Android vorbereitet. Diese Seite beschreibt die vorgesehene Fassung. Das freigegebene Rechtsdokument wird vor dem Start der App hier veröffentlicht.",
+      "sections": []
+    }
+  },
+  "fr": {
+    "privacy": {
+      "title": "Confidentialité",
+      "description": "FLEETIQ prépare son lancement sur Android. Cette page présente la version en préparation. Le document juridique approuvé sera accessible ici avant le lancement de l’application.",
+      "sections": [
+        [
+          "Visiter le site et contacter l’assistance",
+          "GitHub Pages héberge le site et journalise les adresses IP des visiteurs pour la sécurité. Les pages sont accessibles sans compte. Si vous écrivez à fleetiq.office@gmail.com, l’exploitant reçoit votre message et votre adresse de réponse via Gmail. Envoyez seulement les informations nécessaires. Pour une question générale, une pièce d’identité, un numéro d’identification du véhicule ou des papiers du véhicule sont inutiles."
+        ],
+        [
+          "Langue du site",
+          "Lorsque vous choisissez une langue, votre navigateur enregistre ce choix sur votre appareil. Vous pouvez changer la langue dans le menu ou effacer la préférence dans les données du site."
+        ]
+      ]
+    },
+    "terms-free": {
+      "title": "Conditions de Personal Free",
+      "description": "FLEETIQ prépare son lancement sur Android. Cette page présente la version en préparation. Le document juridique approuvé sera accessible ici avant le lancement de l’application.",
+      "sections": []
+    },
+    "terms-pro": {
+      "title": "Conditions de Personal Pro",
+      "description": "FLEETIQ prépare son lancement sur Android. Cette page présente la version en préparation. Le document juridique approuvé sera accessible ici avant le lancement de l’application.",
+      "sections": []
+    },
+    "terms-business": {
+      "title": "Conditions de Business",
+      "description": "FLEETIQ prépare son lancement sur Android. Cette page présente la version en préparation. Le document juridique approuvé sera accessible ici avant le lancement de l’application.",
+      "sections": []
+    }
+  },
+  "it": {
+    "privacy": {
+      "title": "Privacy",
+      "description": "FLEETIQ si prepara al lancio su Android. Questa pagina descrive la versione in preparazione. Il documento legale approvato sarà disponibile qui prima del lancio dell’app.",
+      "sections": [
+        [
+          "Visite al sito e contatti via e-mail",
+          "GitHub Pages ospita il sito e registra gli indirizzi IP dei visitatori per ragioni di sicurezza. Le pagine sono accessibili senza account. Se scrivi a fleetiq.office@gmail.com, il titolare riceve tramite Gmail il messaggio e l’indirizzo a cui rispondere. Invia solo le informazioni necessarie. Per una domanda generale non occorrono documenti di identità, numero di telaio o documenti del veicolo."
+        ],
+        [
+          "Lingua del sito",
+          "Quando scegli una lingua, il browser salva la preferenza sul dispositivo. Puoi cambiarla dal menu o cancellarla nelle impostazioni dei dati del sito."
+        ]
+      ]
+    },
+    "terms-free": {
+      "title": "Condizioni di Personal Free",
+      "description": "FLEETIQ si prepara al lancio su Android. Questa pagina descrive la versione in preparazione. Il documento legale approvato sarà disponibile qui prima del lancio dell’app.",
+      "sections": []
+    },
+    "terms-pro": {
+      "title": "Condizioni di Personal Pro",
+      "description": "FLEETIQ si prepara al lancio su Android. Questa pagina descrive la versione in preparazione. Il documento legale approvato sarà disponibile qui prima del lancio dell’app.",
+      "sections": []
+    },
+    "terms-business": {
+      "title": "Condizioni di Business",
+      "description": "FLEETIQ si prepara al lancio su Android. Questa pagina descrive la versione in preparazione. Il documento legale approvato sarà disponibile qui prima del lancio dell’app.",
+      "sections": []
+    }
+  },
+  "es": {
+    "privacy": {
+      "title": "Privacidad",
+      "description": "FLEETIQ prepara su lanzamiento en Android. Esta página describe la versión en preparación. El documento legal aprobado estará disponible aquí antes del lanzamiento de la aplicación.",
+      "sections": [
+        [
+          "Visitas al sitio y contacto por correo",
+          "GitHub Pages aloja el sitio y registra las direcciones IP de los visitantes por seguridad. Las páginas se pueden leer sin cuenta. Si escribes a fleetiq.office@gmail.com, el titular recibe tu mensaje y tu dirección de respuesta a través de Gmail. Envía únicamente la información necesaria. Para una consulta general no es preciso adjuntar documentos de identidad, el número de bastidor ni la documentación del vehículo."
+        ],
+        [
+          "Idioma del sitio",
+          "Cuando eliges un idioma, tu navegador guarda la preferencia en el dispositivo. Puedes cambiarla en el menú o borrar la preferencia en los datos del sitio."
+        ]
+      ]
+    },
+    "terms-free": {
+      "title": "Condiciones de Personal Free",
+      "description": "FLEETIQ prepara su lanzamiento en Android. Esta página describe la versión en preparación. El documento legal aprobado estará disponible aquí antes del lanzamiento de la aplicación.",
+      "sections": []
+    },
+    "terms-pro": {
+      "title": "Condiciones de Personal Pro",
+      "description": "FLEETIQ prepara su lanzamiento en Android. Esta página describe la versión en preparación. El documento legal aprobado estará disponible aquí antes del lanzamiento de la aplicación.",
+      "sections": []
+    },
+    "terms-business": {
+      "title": "Condiciones de Business",
+      "description": "FLEETIQ prepara su lanzamiento en Android. Esta página describe la versión en preparación. El documento legal aprobado estará disponible aquí antes del lanzamiento de la aplicación.",
+      "sections": []
+    }
+  }
+}

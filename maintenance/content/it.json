@@ -1,0 +1,271 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Funzionalità",
+    "guardian": "Guardian",
+    "editions": "Edizioni",
+    "help": "Guide",
+    "contact": "Contatti",
+    "privacy": "Privacy",
+    "terms": "Condizioni"
+  },
+  "ui": {
+    "skip": "Vai al contenuto",
+    "menu": "Menu",
+    "close": "Chiudi il menu",
+    "language": "Lingua del sito",
+    "mainNav": "Navigazione principale",
+    "footerNav": "Navigazione a piè di pagina",
+    "guideNav": "Navigazione tra le guide",
+    "homeLink": "Home di FLEETIQ",
+    "status": "Lancio in preparazione",
+    "android": "App per Android",
+    "viewFeatures": "Esplora le funzionalità",
+    "viewGuardian": "Scopri Guardian",
+    "compare": "Confronta le edizioni",
+    "readGuide": "Apri la guida",
+    "email": "Scrivici",
+    "back": "Torna alla home",
+    "contents": "Indice",
+    "feature": "Funzione",
+    "termsFree": "Condizioni Personal Free",
+    "termsPro": "Condizioni Personal Pro",
+    "termsBusiness": "Condizioni Business",
+    "legal": "Documenti legali",
+    "screens": "Schermate dell’app"
+  },
+  "seo": {
+    "home": [
+      "FLEETIQ | Storico dei veicoli e Guardian per Android",
+      "Tieni traccia della manutenzione, dei documenti e delle spese. Scopri quali dati OBD può leggere Guardian. Il lancio su Google Play è in preparazione."
+    ],
+    "features": [
+      "Funzionalità per la gestione dei veicoli | FLEETIQ",
+      "Consulta chilometraggi, interventi, rifornimenti, documenti e appuntamenti di ogni veicolo nell’app FLEETIQ per Android."
+    ],
+    "guardian": [
+      "Guardian | Sensori OBD, controlli e rapporti | FLEETIQ",
+      "Scopri quali dati può leggere un adattatore OBD compatibile e come interpretare valori in tempo reale, codici di guasto e stime di potenza."
+    ],
+    "editions": [
+      "Edizioni Personal Free, Personal Pro e Business | FLEETIQ",
+      "Confronta la gestione gratuita dei veicoli con Guardian e il backup completo di Personal Pro. Scopri come le organizzazioni accedono a FLEETIQ Business."
+    ],
+    "help": [
+      "Guide per l’utente | FLEETIQ",
+      "Consulta le guide Personal Free, Personal Pro, Business e Guardian, dall’inserimento del primo veicolo alla lettura di un rapporto salvato."
+    ],
+    "contact": [
+      "Contatti e assistenza | FLEETIQ",
+      "Contatta FLEETIQ per domande sull’app Android, sulla privacy o sulla distribuzione contrattuale dell’edizione Business."
+    ],
+    "privacy": [
+      "Informativa sulla privacy | FLEETIQ",
+      "Informazioni sui dati di FLEETIQ Personal, le autorizzazioni Android, le esportazioni, l’abbonamento e i tuoi diritti in materia di protezione dei dati."
+    ],
+    "terms": [
+      "Condizioni di utilizzo | FLEETIQ",
+      "Consulta le condizioni di Personal Free e Personal Pro e quelle per la distribuzione contrattuale separata di FLEETIQ Business."
+    ],
+    "notFound": [
+      "Pagina non trovata | FLEETIQ",
+      "Trova la home e le guide per l’utente di FLEETIQ."
+    ]
+  },
+  "home": {
+    "headline": "Tutta la storia della tua auto in un solo posto.",
+    "intro": "FLEETIQ riunisce manutenzione, documenti e costi di ogni veicolo su Android. Con Guardian puoi vedere anche i dati che l’auto comunica attraverso la presa OBD.",
+    "featuresTitle": "Dal primo pieno al prossimo tagliando",
+    "guardianTitle": "Quali dati può leggere Guardian sulla tua auto?",
+    "guardianBody": "Collega un adattatore compatibile per individuare i sensori disponibili, seguire i valori in tempo reale e conservare i rapporti nello storico del veicolo.",
+    "editionsTitle": "Scegli la tua edizione FLEETIQ",
+    "helpTitle": "Primi passi con FLEETIQ",
+    "helpBody": "Le guide spiegano come aggiungere un veicolo, registrare un intervento e interpretare il tuo primo rapporto Guardian."
+  },
+  "features": {
+    "headline": "Una scheda per ogni veicolo",
+    "intro": "Seleziona un veicolo per ritrovare gli interventi eseguiti, i documenti e le spese.",
+    "items": [
+      [
+        "Veicoli",
+        "Crea una scheda per ogni auto. Con Personal Free puoi gestire tutti i veicoli che vuoi senza abbonamento."
+      ],
+      [
+        "Chilometraggio",
+        "Registra la lettura del contachilometri e la data. Consulta lo storico per verificare una voce o programmare il prossimo tagliando."
+      ],
+      [
+        "Manutenzione e riparazioni",
+        "Annota l’intervento eseguito, la data, i chilometri, i ricambi e la manodopera. Gli appuntamenti futuri restano distinti dai lavori conclusi."
+      ],
+      [
+        "Documenti e allegati",
+        "Conserva polizze, foto e documenti nella scheda del veicolo. Quando importi una polizza, confronta con l’originale i campi compilati tramite il riconoscimento del testo."
+      ],
+      [
+        "Rifornimenti e spese",
+        "Inserisci la quantità, l’importo e la valuta. Confronta carburante, manutenzione e altre spese dello stesso veicolo."
+      ],
+      [
+        "Appuntamenti e promemoria",
+        "Programma le visite in officina e tieni d’occhio le scadenze. Consenti le notifiche in Android per ricevere i promemoria."
+      ],
+      [
+        "Storico ed esportazioni",
+        "Riapri un evento dallo storico o esporta un rapporto disponibile nel modulo in uso. Scegli dove salvare il file."
+      ],
+      [
+        "Accesso offline",
+        "Nelle edizioni Personal puoi consultare sul telefono le schede e le guide salvate. Per verificare l’abbonamento Pro occorre collegarsi periodicamente a Google Play."
+      ]
+    ]
+  },
+  "guardian": {
+    "headline": "Cosa comunica la tua auto tramite OBD",
+    "intro": "Guardian legge i dati che la centralina del veicolo e l’adattatore possono fornire. Configura la connessione a veicolo parcheggiato.",
+    "items": [
+      [
+        "Collegare l’adattatore",
+        "Inserisci un adattatore ELM327 compatibile con Bluetooth classico nella presa OBD-II. Abbinalo in Android, seleziona il veicolo e consenti l’accesso ai dispositivi nelle vicinanze."
+      ],
+      [
+        "Sensori e compatibilità",
+        "L’analisi identifica la centralina (ECU) e i parametri disponibili. Un parametro dichiarato supportato può ancora essere privo di letture valide. La guida illustra le verifiche rapida, completa e selettiva."
+      ],
+      [
+        "Guardian Live",
+        "Scegli i sensori disponibili, segui valori e grafici e avvia o arresta la registrazione. Puoi richiudere l’elenco dei parametri mantenendo la selezione."
+      ],
+      [
+        "Guardian Check",
+        "Consulta separatamente i codici di guasto memorizzati, in attesa e permanenti. «NO DATA» indica che non è arrivata una risposta utilizzabile. Il controllo può quindi dare un esito parziale."
+      ],
+      [
+        "Guardian Performance",
+        "Indica la massa totale e verifica la fonte della velocità e le condizioni del percorso. Il rapporto distingue la componente di accelerazione, la potenza totale stimata alle ruote e, se i dati sono sufficienti, la potenza del motore."
+      ],
+      [
+        "Storico e rapporti",
+        "Riapri una sessione per verificare il grafico, l’istante e la qualità della lettura. Esporta il rapporto disponibile in CSV o PDF e controlla il destinatario."
+      ]
+    ],
+    "interpretTitle": "Come leggere un risultato",
+    "interpret": [
+      [
+        "Misura",
+        "Un valore misurato ha una fonte, un’unità e un istante di lettura. Le capacità della centralina e il tempo di risposta dell’adattatore determinano cosa puoi osservare."
+      ],
+      [
+        "Stima",
+        "Un picco osservato può durare pochissimo. Leggi l’intervallo di incertezza e distingui il picco convalidato dalla potenza mantenuta nel tempo. Un banco prova misura in condizioni controllate."
+      ],
+      [
+        "Diagnosi",
+        "Un codice di guasto o un singolo valore offre un indizio. Per confermare la causa di un guasto, un tecnico confronta i dati con i sintomi e con le verifiche sul veicolo."
+      ]
+    ]
+  },
+  "editions": {
+    "headline": "Scegli un’edizione FLEETIQ",
+    "intro": "Le edizioni Personal servono a gestire i propri veicoli. Business viene distribuita separatamente alle organizzazioni. Tutte le edizioni sono senza pubblicità.",
+    "cards": [
+      [
+        "FLEETIQ Personal Free",
+        "Schede dei veicoli, documenti, costi e storico senza obbligo di abbonamento."
+      ],
+      [
+        "FLEETIQ Personal Pro",
+        "Comprende le funzioni di Personal Free, Guardian e il backup completo con ripristino. L’abbonamento si gestisce da Google Play."
+      ],
+      [
+        "FLEETIQ Business",
+        "L’organizzazione gestisce utenti, ruoli, dispositivi e sincronizzazione con il proprio server configurato, secondo un contratto separato."
+      ]
+    ],
+    "tableTitle": "Funzioni per edizione",
+    "rows": [
+      [
+        "Schede dei veicoli, manutenzione e documenti",
+        "Inclusi",
+        "Inclusi",
+        "Secondo il ruolo"
+      ],
+      [
+        "Guardian",
+        "Non disponibile",
+        "Incluso",
+        "Secondo la licenza e il ruolo"
+      ],
+      [
+        "Backup completo e ripristino",
+        "Non disponibili",
+        "Inclusi",
+        "Secondo i permessi dell’organizzazione"
+      ],
+      [
+        "Utenti, ruoli e sincronizzazione Business",
+        "Non disponibili",
+        "Non disponibili",
+        "Secondo il contratto"
+      ],
+      [
+        "Accesso",
+        "Gratuito",
+        "Abbonamento Google Play",
+        "Contratto separato"
+      ]
+    ],
+    "billing": "Al lancio potrai verificare su Google Play prezzo, periodo di fatturazione e disponibilità di Personal Pro prima di confermare l’acquisto."
+  },
+  "help": {
+    "headline": "Guide per l’utente",
+    "intro": "Scegli il manuale della tua edizione o apri direttamente la guida Guardian. Le istruzioni essenziali sono disponibili anche nell’app.",
+    "manuals": {
+      "free": [
+        "Manuale Personal Free",
+        "Aggiungi il primo veicolo, registra i chilometri, organizza i documenti e tieni traccia delle spese."
+      ],
+      "pro": [
+        "Manuale Personal Pro",
+        "Verifica l’abbonamento e scopri come creare e ripristinare un backup completo."
+      ],
+      "business": [
+        "Manuale Business",
+        "Consulta le istruzioni su licenza, permessi degli utenti, dispositivi e sincronizzazione."
+      ],
+      "guardian": [
+        "Guida Guardian",
+        "Collega l’adattatore, individua i sensori e interpreta le sessioni Live, Check e Performance."
+      ]
+    },
+    "legalBody": "Consulta l’informativa sulla privacy e le condizioni della tua edizione."
+  },
+  "contact": {
+    "headline": "Contatta FLEETIQ",
+    "intro": "Per domande sull’app, sui diritti relativi ai tuoi dati o sulla distribuzione Business, scrivi all’indirizzo ufficiale qui sotto.",
+    "supportTitle": "Assistenza per l’app",
+    "support": "Indica l’edizione, la versione Android, la schermata e i passaggi che precedono il problema. Se invii una schermata, oscura targhe, numeri di telaio e dati personali.",
+    "businessTitle": "Richieste Business",
+    "business": "Per la licenza contrattuale, descrivi il tipo di organizzazione e l’attività di cui vuoi discutere."
+  },
+  "legal": {
+    "privacyTitle": "Informativa sulla privacy",
+    "termsTitle": "Condizioni di utilizzo",
+    "privacyIntro": "Scopri come Personal Free e Personal Pro utilizzano i dati e come contattare il titolare del trattamento.",
+    "termsIntro": "Scegli le condizioni della tua edizione. La distribuzione Business è disciplinata da un contratto separato.",
+    "preview": "I documenti legali dell’app sono in fase di approvazione in vista del lancio.",
+    "websiteLink": "Informazioni sulla privacy del sito"
+  },
+  "notFound": {
+    "headline": "Pagina non trovata",
+    "intro": "Torna alla home o scegli una guida nella sezione di assistenza."
+  },
+  "screens": {
+    "overview": "Panoramica dei veicoli",
+    "vehicle": "Scheda del veicolo",
+    "service": "Manutenzione e storico",
+    "live": "Valori e grafici di Guardian Live",
+    "check": "Rapporto Guardian Check",
+    "performance": "Rapporto Guardian Performance"
+  }
+}

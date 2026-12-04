@@ -1,14 +1,15 @@
-# FLEETIQ website
-Static bilingual (RO/EN) website for the FLEETIQ project. Development-stage statements are intentionally explicit. No backend, cookies for tracking, third-party fonts or external assets.
+# FLEETIQ
 
-## Publish via GitHub Pages
-1. Create a public GitHub repository, e.g. `fleetiq-site`.
-2. Upload `index.html`, `privacy.html`, `style.css`, `script.js` to repository root.
-3. Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save.
-4. Visit `https://YOUR_USERNAME.github.io/fleetiq-site/` after deployment.
+Site-ul oficial al aplicației Android FLEETIQ, în română, engleză, germană, franceză, italiană și spaniolă. Site static pentru GitHub Pages, în directorul de proiect /fleetiq-site/.
 
-## Before sharing the website in a commercial application form
-- Replace the contact placeholder with a working professional email.
-- Confirm product statements and update the project status.
-- Complete a real privacy policy for the Android app before using it as a Play Store privacy policy; the included notice is NOT a complete app privacy policy.
-- Do not claim OpenAI approval or integration is active until verified.
+## Întreținere
+
+Conținutul editabil al paginilor se găsește în maintenance/content. Cele patru manuale per limbă se găsesc în maintenance/manuals; informațiile publice pentru perioada de pregătire se află în maintenance/notices.json. Documentele juridice supuse aprobării titularului sunt păstrate separat. Stilurile, accesibilitatea navigării și elementele vizuale folosesc style.css, script.js și assets. Fișierul de licență al fontului este inclus lângă font.
+
+După editarea surselor, rulează comanda de mai jos cu Python 3 și include fișierele generate în același commit. Pentru previzualizare servește directorul sub /fleetiq-site/, inclusiv când lucrezi local. Verifică pagina principală, meniul mobil, selecția limbii, /privacy.html și ghidurile înaintea publicării.
+
+    python3 maintenance/build.py
+
+Capturile demonstrative aprobate au șase poziții, configurate în maintenance/screens.json. Cheile sunt limba și categoria (overview, vehicle, service, live, check sau performance); valoarea este denumirea imaginii, de exemplu ro-vehicle.png. Amplasează PNG-ul real și aprobat în assets/screens. Când nu există capturi aprobate, galeria aferentă rămâne ascunsă. Imaginile editoriale ale automobilului și adaptorului sunt ilustrații ale subiectului.
+
+GitHub Pages distribuie fișierele statice din main. După schimbare verifică rularea Pages și URL-urile HTTPS. Pentru revenire folosește un commit git revert al actualizării publice, după verificarea eventualelor schimbări intervenite între timp.
