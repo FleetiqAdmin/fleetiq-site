@@ -1,6 +1,7 @@
 """Generate the public GitHub Pages tree from curated translations and the canonical manuals."""
 from pathlib import Path
 from html import escape
+from roadtest import examples, labels
 import json, re, shutil, xml.etree.ElementTree as ET
 source=Path(__file__).resolve().parent
 site=source.parent
@@ -10,7 +11,7 @@ origin='https://fleetiqadmin.github.io'+base
 docs=('free','pro','business','guardian')
 notes=json.loads((source/'notices.json').read_text())
 copy={l:json.loads((source/'content'/(l+'.json')).read_text()) for l in langs}
-pages=('home','features','guardian','editions','help','contact','privacy','terms')+tuple('manual-'+k for k in docs)+('terms-free','terms-pro','terms-business')
+pages=('home','features','guardian','tests','editions','help','contact','privacy','terms')+tuple('manual-'+k for k in docs)+('terms-free','terms-pro','terms-business')
 e=lambda t:escape(t,quote=True)
 def route(l,k):return l+'/' + ('' if k=='home' else k+'.html')
 def url(l,k):return base+route(l,k)
@@ -59,8 +60,9 @@ def body(l,k):
   guardian=sec('<div class="split"><div><h2>'+e(h['guardianTitle'])+'</h2><p>'+e(h['guardianBody'])+'</p>'+link(l,'guardian',u['viewGuardian'],'button')+'</div>'+img('guardian-connector.webp',960,600)+'</div>','dark')
   return hero+feats+guardian+sec(head(h['editionsTitle'],link(l,'editions',u['compare'],'inline-link'))+cards(d['editions']['cards']))+sec('<div class="split"><h2>'+e(h['helpTitle'])+'</h2><div><p>'+e(h['helpBody'])+'</p>'+link(l,'help',n['help'],'inline-link')+'</div></div>','guideband')
  if k=='features':return intro(d[k]['headline'],d[k]['intro'])+'<div class="section wrap">'+feature_rows(d[k]['items'])+'<div class="subnav">'+link(l,'manual-free',d['help']['manuals']['free'][0])+link(l,'editions',u['compare'])+'</div></div>'+gallery(l,('overview','vehicle','service'))
+ if k=='tests':return intro('FLEETIQ Guardian — '+labels[l]['title'],labels[l]['intro'])+examples(l,base)
  if k=='guardian':
-  g=d[k];return intro(g['headline'],g['intro'])+'<div class="section wrap">'+details_list(g['items'])+'</div>'+sec(head(g['interpretTitle'])+cards(g['interpret']),'guideband')+sec(link(l,'manual-guardian',d['help']['manuals']['guardian'][0],'button'))+gallery(l,('live','check','performance'))
+  g=d[k];return intro(g['headline'],g['intro'])+'<div class="wrap subnav">'+link(l,'tests',labels[l]['open']+' →')+'</div>'+'<div class="section wrap">'+details_list(g['items'])+'</div>'+sec(head(g['interpretTitle'])+cards(g['interpret']),'guideband')+sec(link(l,'manual-guardian',d['help']['manuals']['guardian'][0],'button'))+gallery(l,('live','check','performance'))
  if k=='editions':
   g=d[k]; ed=['Personal Free','Personal Pro','Business'];rows=''.join('<tr><th scope="row">'+e(a)+'</th>'+''.join(f'<td data-edition="{edition}">{e(v)}</td>' for edition,v in zip(ed,vals))+'</tr>' for a,*vals in g['rows'])
   return intro(g['headline'],g['intro'])+'<div class="section wrap">'+cards(g['cards'])+'</div>'+sec('<div class="tablebox"><table><caption>'+e(g['tableTitle'])+'</caption><thead><tr>'+''.join('<th scope="col">'+e(t)+'</th>' for t in [u['feature']]+ed)+'</tr></thead><tbody>'+rows+'</tbody></table></div><p class="notice">'+e(g['billing'])+'</p><div class="subnav">'+''.join(link(l,'manual-'+x,d['help']['manuals'][x][0]) for x in ('free','pro','business'))+'</div>','rule')
@@ -69,7 +71,7 @@ def body(l,k):
  if k=='contact':
   g=d[k];return intro(g['headline'],g['intro'])+'<div class="section wrap"><a class="contactmail mailblock" href="mailto:fleetiq.office@gmail.com">fleetiq.office@gmail.com</a></div>'+sec(details_list([(g['supportTitle'],g['support']),(g['businessTitle'],g['business'])]),'rule')
  if k.startswith('manual-'):
-  key=k[7:];title,rows=manuals(l,key);return reading(l,title,d['help']['manuals'][key][1],rows)
+  key=k[7:];title,rows=manuals(l,key);return reading(l,title,d['help']['manuals'][key][1],rows)+(examples(l,base,True) if key=='guardian' else '')
  if k=='terms':
   g=d['legal'];return intro(g['termsTitle'],g['preview'])+'<div class="section wrap"><div class="guidecards">'+''.join('<article><h2>'+link(l,'terms-'+x,u['terms'+x.capitalize()])+'</h2></article>' for x in ['free','pro','business'])+'</div></div>'
  if k in notes[l]:
@@ -79,6 +81,7 @@ def body(l,k):
  return intro(d['notFound']['headline'],d['notFound']['intro'])+sec(link(l,'home',u['back'],'button'))
 def chart(l,k):
  d=copy[l]
+ if k=='tests':return [labels[l]['title']+' | FLEETIQ Guardian',labels[l]['intro']]
  if k in d['seo']:return d['seo'][k]
  if k.startswith('manual-'):
   h,t=d['help']['manuals'][k[7:]];return [h+' | FLEETIQ',t]
@@ -92,6 +95,8 @@ def layout(l,k,entry=False,relpath=None):
  hd+='<meta property="og:type" content="website"><meta property="og:site_name" content="FLEETIQ"><meta property="og:locale" content="'+{'ro':'ro_RO','en':'en_GB','de':'de_DE','fr':'fr_FR','it':'it_IT','es':'es_ES'}[l]+'"><meta property="og:title" content="'+e(title)+'"><meta property="og:description" content="'+e(desc)+'"><meta property="og:url" content="'+alt(l)+'"><meta property="og:image" content="'+origin+'assets/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#071f27">'
  if k=='notFound':hd+='<meta name="robots" content="noindex">'
  hd+='<link rel="icon" type="image/png" href="'+base+'favicon.png"><link rel="stylesheet" href="'+base+'style.css"><script defer src="'+base+'script.js"></script></head><body>'
+ if k in ('tests','manual-guardian'):
+  hd=hd.replace('</head>',f'<link rel="stylesheet" href="{base}assets/roadtest.css"><script defer src="{base}assets/roadtest.js"></script></head>')
  navlinks=''.join('<a href="'+url(l,key)+'"'+(' aria-current="page"' if k==key else '')+'>'+e(nav[key])+'</a>' for key in ('features','guardian','editions','help','contact'))
  langlinks=''.join(f'<a href="{base}{(x+"/404.html") if k=="notFound" else route(x,k)}" lang="{x}" hreflang="{x}" data-lang="{x}"'+(' aria-current="true"' if l==x else '')+'>'+e(label)+'</a>' for x,label in langs.items())
  header='<a class="skip" href="#main">'+e(ui['skip'])+'</a><header class="site-head"><div class="bar wrap">'+brand(l)+'<nav class="links" aria-label="'+e(ui['mainNav'])+'">'+navlinks+'</nav><details class="mobile-menu"><summary>'+e(ui['menu'])+'</summary><nav class="mobilenav" aria-label="'+e(ui['mainNav'])+'">'+navlinks+'</nav></details><details class="language"><summary aria-label="'+e(ui['language'])+' · '+e(langs[l])+'">'+l.upper()+'</summary><div class="langlist">'+langlinks+'</div></details></div></header>'

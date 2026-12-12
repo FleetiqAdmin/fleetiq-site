@@ -1,0 +1,88 @@
+.road {
+  --signal: #006a62;
+  --second: #a7440a;
+  --plot-bg: #fff;
+  --trace-line: #c9d9d4;
+  --chart-ink: #12252b;
+  --chart-muted: #385456;
+  --panel: #e4efec;
+  color: var(--chart-ink);
+  padding-block: clamp(2.4rem,5vw,4.75rem);
+  font-variant-numeric: tabular-nums;
+}
+.road section + section {margin-top:4.5rem;padding-top:3rem;border-top:1px solid var(--trace-line)}
+.road p {max-width:76ch;line-height:1.65;color:var(--chart-muted);margin-block:1rem}
+.road h2 {margin-bottom:1.5rem}
+.road h3 {line-height:1.22;font-size:clamp(1.25rem,2.1vw,1.67rem)}
+.road .dateline {color:var(--signal);font-weight:650;font-size:.95rem;margin-top:0}
+.summary-pair,.sensor-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--trace-line);border:1px solid var(--trace-line);border-radius:.7rem;overflow:hidden;margin-block:1.5rem}
+.summary-pair div {background:var(--dark);padding:clamp(1rem,3vw,2.3rem);color:white;display:grid;gap:.45rem}
+.summary-pair strong {font:600 clamp(2rem,4vw,3.8rem)/1.12 "Barlow Condensed",sans-serif;color:var(--aqua)}
+.summary-pair small,.road small {font-size:.9rem}
+.road .chartlinks,.reportlinks {display:flex;flex-wrap:wrap;gap:.55rem 1rem;margin-block:1.7rem;align-items:center}
+.road a:not(.button) {color:var(--signal);font-weight:650;text-decoration-thickness:1px;text-underline-offset:.25rem;padding-block:.65rem}
+.road a:hover {text-decoration-thickness:2px}
+.reportlinks small {flex-basis:100%;color:var(--chart-muted)}
+.tracebox {margin:1.5rem 0 2.3rem;padding:clamp(.85rem,2.4vw,2rem);background:var(--plot-bg);border-radius:.85rem;border:1px solid var(--trace-line);break-inside:avoid}
+.tracebox figcaption,.legend {display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between}
+.legend {font-size:.95rem;font-weight:650;line-height:1.4}
+.legend span:before {display:inline-block;content:'';width:.7em;height:.7em;background:currentColor;border-radius:50%;margin-right:.45em}
+.legend .plot-b:before {border-radius:0}
+.plot-a {color:var(--signal)}
+.plot-b {color:var(--second)}
+.tracebox svg {display:block;width:100%;height:100%;cursor:crosshair;touch-action:pan-y pinch-zoom;overflow:visible}
+.plot-frame {display:flex;gap:.8rem;margin:3.2rem 1rem 5.2rem 0;height:clamp(10rem,25vw,22rem);font-size:clamp(.77rem,1.25vw,1rem);color:var(--chart-muted)}
+.plot-frame .field {flex:1;min-width:0}
+.y-axis {display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;position:relative;line-height:1;white-space:nowrap;margin-block:-.5em}
+.y-axis b {position:absolute;top:-1.7rem;left:0}
+.x-axis {position:relative;text-align:center;margin-top:1.5rem;line-height:1}
+.x-axis span {white-space:nowrap;position:absolute;transform:translateX(-50%)}
+.x-axis b {display:block;padding-top:1.65rem}
+.tracebox .dot path,.tracebox .trace,.tracebox .barline,.tracebox .reject {vector-effect:non-scaling-stroke}
+.tracebox path {stroke:currentColor;fill:none;stroke-width:2}
+.tracebox .gridline {color:var(--trace-line);stroke-width:1}
+.tracebox .anchor {color:var(--chart-muted);stroke-width:1;stroke-dasharray:3 7;opacity:.5}
+.tracebox .reject {color:var(--second);stroke-width:2}
+.tracebox .barline {stroke-width:2.25}
+.dot {fill:currentColor;stroke:var(--plot-bg);stroke-width:1.2}
+.dot path {stroke-width:3}
+.dot.current {outline:2px solid var(--chart-ink);outline-offset:4px}
+.scrub {padding:.6rem 1rem .9rem;background:var(--panel);border-radius:.45rem}
+.scrub output {display:block;font-weight:550;min-height:1.6em}
+.scrub input {display:block;cursor:pointer;width:100%;min-height:44px;margin:0;accent-color:var(--signal)}
+.scrub input:focus-visible {outline:3px solid var(--signal)}
+.tracebox summary {color:var(--signal);cursor:pointer;padding:.85rem 0 .3rem;font-weight:650;min-height:44px}
+.rawrows {max-height:23rem;overflow:auto}
+.road table {display:table;background:var(--plot-bg);width:100%;font-size:.94rem}
+.road thead {display:table-header-group;position:static;width:auto;height:auto;clip-path:none;overflow:visible}
+.road tbody {display:table-row-group}
+.road tr {display:table-row}
+.road th,.road td {display:table-cell;background:inherit;color:inherit;padding:.65rem;text-align:left;border-bottom:1px solid var(--trace-line);overflow-wrap:anywhere}
+.road th:first-child {white-space:nowrap;min-width:6rem;width:18%}
+.road td:before {display:none}
+.sensor-list div,.inventory div {display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem;background:var(--plot-bg)}
+.sensor-list dt small {display:block;color:var(--chart-muted)}
+.road dd {margin:0;font-weight:650}
+.sensor-list dd {white-space:nowrap;color:var(--signal);font-size:1.15rem}
+.inventory div {align-items:baseline;border-bottom:1px solid var(--trace-line)}
+.inventory dt {flex-basis:35%}
+.inventory dd {flex:1}
+@media (max-width:48rem) {
+  .summary-pair,.sensor-list {grid-template-columns:1fr}
+  .inventory div {display:block}
+  .inventory dt {margin-bottom:.4rem}
+  .road th,.road td {padding:.55rem .25rem}
+  .tracebox .trace,.tracebox .barline {stroke-width:1.6}
+  .plot-frame {margin-right:.9rem;gap:.5rem}
+  .dot path {stroke-width:2}
+  .dot rect,.dot circle,.dot path {transform:scaleX(1.7)}
+  .tracebox .anchor {opacity:.33}
+  .scrub {font-size:.92rem;padding-inline:.65rem}
+}
+@media (prefers-color-scheme:dark) {
+  .road {--signal:#76e4c6;--second:#ffb578;--plot-bg:#0d2b33;--chart-ink:#effaf8;--chart-muted:#c6deda;--trace-line:#37575c;--panel:#153c42;color-scheme:dark;background:#071f27}
+  body:has(.road) {background:#071f27}
+  body:has(.road) .intro,body:has(.road) .reading {background:var(--paper);color:var(--ink)}
+  body:has(.road) .reading {padding:1.3rem}
+  .road .button {color:#071f27;background:var(--aqua)}
+}
